@@ -1,0 +1,40 @@
+# Video files
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Feature files (.npy files)
+*.npy
+*.npz
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+
+
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# IDE-specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+*.bak
